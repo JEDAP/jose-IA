@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Missão IA</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">🤖 Missão IA</div>
+
+            <div class="menu">
+                <a href="#inicio">Início</a>
+                <a href="#missoes">Missões</a>
+                <a href="#sobre">Sobre</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <span class="tag">DESAFIO TECNOLÓGICO</span>
+
+                <h1>
+                    Sua missão é
+                    <span>dominar a IA.</span>
+                </h1>
+
+                <p>
+                    Complete desafios, responda perguntas e descubra
+                    como a Inteligência Artificial está transformando o mundo.
+                </p>
+
+                <button class="primary-button" onclick="iniciarMissao()">
+                    🚀 Começar missão
+                </button>
+            </div>
+
+            <div class="robot">
+                🤖
+            </div>
+        </section>
+
+
+        <section id="missoes" class="mission-section">
+
+            <div class="section-title">
+                <span>MISSÕES</span>
+                <h2>Complete sua jornada</h2>
+                <p>Aprenda conceitos importantes sobre Inteligência Artificial.</p>
+            </div>
+
+            <div class="progress-area">
+                <div class="progress-info">
+                    <span>Progresso</span>
+                    <span id="progressText">0 / 4</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progress"></div>
+                </div>
+            </div>
+
+
+            <div id="quiz">
+
+                <div class="mission-card active" id="mission1">
+                    <span class="mission-number">MISSÃO 01</span>
+
+                    <h3>🧠 O que é Inteligência Artificial?</h3>
+
+                    <p>
+                        Qual alternativa define melhor a Inteligência Artificial?
+                    </p>
+
+                    <div class="answers">
+                        <button onclick="responder(1, false)">
+                            A) Um tipo de computador
+                        </button>
+
+                        <button onclick="responder(1, true)">
+                            B) Tecnologia capaz de realizar tarefas que normalmente
+                            exigem inteligência humana
+                        </button>
+
+                        <button onclick="responder(1, false)">
+                            C) Apenas uma linguagem de programação
+                        </button>
+
+                        <button onclick="responder(1, false)">
+                            D) Um sistema operacional
+                        </button>
+                    </div>
+
+                    <div class="feedback" id="feedback1"></div>
+
+                    <button class="next-button" id="next1"
+                            onclick="proximaMissao(2)">
+                        Próxima missão →
+                    </button>
+                </div>
+
+
+                <div class="mission-card" id="mission2">
+                    <span class="mission-number">MISSÃO 02</span>
+
+                    <h3>📊 Machine Learning</h3>
+
+                    <p>
+                        O que é Machine Learning?
+                    </p>
+
+                    <div class="answers">
+                        <button onclick="responder(2, false)">
+                            A) Consertar computadores
+                        </button>
+
+                        <button onclick="responder(2, true)">
+                            B) Fazer sistemas aprenderem padrões a partir de dados
+                        </button>
+
+                        <button onclick="responder(2, false)">
+                            C) Criar componentes eletrônicos
+                        </button>
+
+                        <button onclick="responder(2, false)">
+                            D) Aumentar a memória de um computador
+                        </button>
+                    </div>
+
+                    <div class="feedback" id="feedback2"></div>
+
+                    <button class="next-button" id="next2"
+                            onclick="proximaMissao(3)">
+                        Próxima missão →
+                    </button>
+                </div>
+
+
+                <div class="mission-card" id="mission3">
+                    <span class="mission-number">MISSÃO 03</span>
+
+                    <h3>🌎 IA no cotidiano</h3>
+
+                    <p>
+                        Qual tecnologia pode utilizar Inteligência Artificial?
+                    </p>
+
+                    <div class="answers">
+                        <button onclick="responder(3, true)">
+                            A) Assistentes virtuais que reconhecem voz
+                        </button>
+
+                        <button onclick="responder(3, false)">
+                            B) Um lápis
+                        </button>
+
+                        <button onclick="responder(3, false)">
+                            C) Uma folha de papel
+                        </button>
+
+                        <button onclick="responder(3, false)">
+                            D) Uma lâmpada comum
+                        </button>
+                    </div>
+
+                    <div class="feedback" id="feedback3"></div>
+
+                    <button class="next-button" id="next3"
+                            onclick="proximaMissao(4)">
+                        Próxima missão →
+                    </button>
+                </div>
+
+
+                <div class="mission-card" id="mission4">
+                    <span class="mission-number">MISSÃO 04</span>
+
+                    <h3>🔐 Uso responsável da IA</h3>
+
+                    <p>
+                        Qual é uma boa prática ao utilizar Inteligência Artificial?
+                    </p>
+
+                    <div class="answers">
+                        <button onclick="responder(4, false)">
+                            A) Compartilhar informações pessoais
+                        </button>
+
+                        <button onclick="responder(4, true)">
+                            B) Verificar as informações produzidas pela IA
+                        </button>
+
+                        <button onclick="responder(4, false)">
+                            C) Acreditar em tudo que a IA diz
+                        </button>
+
+                        <button onclick="responder(4, false)">
+                            D) Nunca verificar os resultados
+                        </button>
+                    </div>
+
+                    <div class="feedback" id="feedback4"></div>
+
+                    <button class="next-button" id="finish"
+                            onclick="finalizarMissao()">
+                        🏆 Finalizar missão
+                    </button>
+                </div>
+
+            </div>
+
+
+            <div id="resultado" class="result-card">
+
+                <div class="trophy">🏆</div>
+
+                <h2>Missão concluída!</h2>
+
+                <p>
+                    Você completou todos os desafios.
+                </p>
+
+                <div id="score">0 / 4</div>
+
+                <p id="resultMessage"></p>
+
+                <button class="primary-button" onclick="reiniciar()">
+                    🔄 Jogar novamente
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section id="sobre" class="about">
+
+            <span>SOBRE O PROJETO</span>
+
+            <h2>Aprender IA pode ser uma missão.</h2>
+
+            <p>
+                Este projeto foi criado para ensinar conceitos básicos
+                de Inteligência Artificial de maneira interativa,
+                divertida e acessível.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>🤖 Missão IA — Projeto educacional</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
